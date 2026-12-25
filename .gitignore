@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+
+# Logs & local environment
+*.log
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+
+# Local design reference images
+09c03a3be70b7eb8167621c24be8b8c9.jpg
+2668822e899a0ece96e5fef880a29b1b.jpg
+5adc9f1044dc32b9618f9ce2e77893c6.jpg

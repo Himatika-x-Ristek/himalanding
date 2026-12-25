@@ -1,0 +1,27 @@
+:root {
+  /* UTY Academic Identity Palette */
+  --brand-navy-950: #061326;
+  --brand-navy-900: #091c36;
+  --brand-navy-800: #15325c;
+  --brand-blue-700: #16488a;
+  --brand-gold-500: #eab308;
+  --brand-gold-400: #facc15;
+
+  /* Editorial Surfaces */
+  --surface-page: #f7f8fa;
+  --surface-pure: #ffffff;
+  --surface-warm: #f1f4f8;
+  --rule-light: rgba(15, 23, 42, 0.12);
+  --rule-strong: rgba(15, 23, 42, 0.24);
+  --rule-dark: rgba(248, 250, 252, 0.14);
+
+  /* High-Contrast Ink (WCAG AA/AAA) */
+  --ink-primary: #0b1320;
+  --ink-secondary: #2d3a4d;
+  --ink-muted: #55647a;
+  --ink-on-dark: #f8fafc;
+  --ink-on-dark-muted: #cbd5e1;
+
+  /* Single Architectural Font Family */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
